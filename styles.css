@@ -240,9 +240,9 @@ h1 { margin: 20px 0 0; font-size: clamp(40px, 6vw, 76px); line-height: .96; lett
 #piStats .stat { min-width: 0; }
 #piStats .stat-publications { grid-column: 1 / -1; }
 #piStats .stat span { font-size: .875rem; letter-spacing: .035em; overflow-wrap: anywhere; }
-.metrics-notes { margin-top: 16px; color: var(--slate-600); font-size: .875rem; line-height: 1.65; }
-.metrics-notes p { margin: 6px 0 0; }
-.metrics-notes a { color: var(--blue-800); text-decoration: underline; text-underline-offset: 3px; }
+.footer-notes { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--slate-200); color: var(--slate-600); font-size: .875rem; line-height: 1.65; }
+.footer-notes p { margin: 6px 0 0; }
+.footer-notes a { color: var(--blue-800); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 560px) {
   #piStats { grid-template-columns: 1fr; }
 }
