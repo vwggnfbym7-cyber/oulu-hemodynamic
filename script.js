@@ -40,6 +40,10 @@ const data = {
     piDegree: "MD, PhD, Adjunct Professor of Anaesthesiology and Intensive Care",
     piCardText: "Head of Anesthesia Services, Oulu University Hospital. Research group leader since 2017.",
     piText1: "The research group has been led by Dr Kaakinen since 2017. The central research focus is the clinical reliability and interpretation of hemodynamic monitoring methods and the association between circulatory variables and patient-centered outcomes.",
+    publicationCountNote: "Publication count checked against the CV on 1 December 2026.",
+    metricsSource: "H-index and citations:",
+    metricsAutomatic: "Updated automatically.",
+    metricsChecked: "Checked",
     piText2: "Current research combines large retrospective clinical datasets, prospective method-comparison studies, high-risk perioperative cohorts and intensive care data from Oulu University Hospital.",
     methodsEyebrow: "Research methods",
     methodsTitle: "How we evaluate monitoring data",
@@ -68,8 +72,8 @@ const data = {
     selectedEyebrow: "Selected publications",
     selectedTitle: "Key publications",
     selectedText: "A selected list emphasizing hemodynamic monitoring, mixed venous oxygen saturation, cardiac output monitoring and perioperative outcome research.",
-    fullPubMed: "Full publication list in PubMed",
-    fullPubMedNote: "The publication list opens in PubMed.",
+    fullPubMed: "Publications in PubMed",
+    fullPubMedNote: "New publications may appear in PubMed with a delay.",
     clinicalTitle: "Clinical research environment",
     oysImageCaption: "The new Oulu University Hospital campus. Image: OYS / Oulu University Hospital.",
     clinicalText: "The group is based at Oulu University Hospital, a tertiary academic hospital in Northern Finland. The research environment enables clinically relevant studies using perioperative, cardiac surgical and intensive care data, with strong connections to anaesthesia, intensive care, cardiac surgery, vascular surgery and high-risk perioperative medicine.",
@@ -84,7 +88,7 @@ const data = {
     contactAffiliation: "Oulu University Hospital · University of Oulu",
     footerGroup: "Oulu Perioperative and Critical Care Hemodynamics Research Group",
     footerAffiliation: "Oulu University Hospital · University of Oulu · Pohde",
-    lastUpdated: "Last updated: 24 November 2026"
+    lastUpdated: "Last updated: 1 December 2026"
   },
   fi: {
     fundingTitle: "Suomen Akatemialta rahoitus anestesiologiseen tekoäly­tutkimukseen",
@@ -127,6 +131,10 @@ const data = {
     piDegree: "LT, anestesiologian ja tehohoidon dosentti",
     piCardText: "Osastonylilääkäri, Oulun yliopistollinen sairaala. Tutkimusryhmän vastuullinen tutkija vuodesta 2017.",
     piText1: "Timo Kaakinen on toiminut tutkimusryhmän vastuullisena tutkijana vuodesta 2017. Keskeinen tutkimuksen painopiste on hemodynaamisten monitorointimenetelmien kliininen luotettavuus ja tulkinta sekä verenkiertomuuttujien yhteys potilaalle merkityksellisiin hoitotuloksiin.",
+    publicationCountNote: "Julkaisumäärä tarkistettu CV:stä 1.12.2026.",
+    metricsSource: "H-indeksi ja viittaukset:",
+    metricsAutomatic: "Päivittyy automaattisesti.",
+    metricsChecked: "Tarkistettu",
     piText2: "Nykyinen tutkimus yhdistää suuria retrospektiivisiä kliinisiä aineistoja, prospektiivisia menetelmävertailuja, suuren riskin perioperatiivisia kohortteja ja OYS:n tehohoitoaineistoja.",
     methodsEyebrow: "Tutkimusmenetelmät",
     methodsTitle: "Miten arvioimme monitorointitietoa",
@@ -155,8 +163,8 @@ const data = {
     selectedEyebrow: "Valitut julkaisut",
     selectedTitle: "Keskeiset julkaisut",
     selectedText: "Valittu julkaisuluettelo, jossa painottuvat hemodynaaminen monitorointi, sekaveren happisaturaatio, sydämen minuuttitilavuuden monitorointi ja perioperatiiviset hoitotulokset.",
-    fullPubMed: "Koko julkaisuluettelo PubMedissä",
-    fullPubMedNote: "Julkaisuluettelo avautuu PubMediin.",
+    fullPubMed: "Julkaisut PubMedissä",
+    fullPubMedNote: "Uusimmat julkaisut voivat näkyä PubMedissä viiveellä.",
     clinicalTitle: "Kliininen tutkimusympäristö",
     oysImageCaption: "Uusi Oulun yliopistollinen sairaala. Kuva: OYS / Oulun yliopistollinen sairaala.",
     clinicalText: "Ryhmä toimii Oulun yliopistollisessa sairaalassa, joka on Pohjois-Suomen vaativan erikoissairaanhoidon keskus. Tutkimusympäristö mahdollistaa kliinisesti merkitykselliset tutkimukset perioperatiivisista, sydänkirurgisista ja tehohoidon aineistoista.",
@@ -171,16 +179,97 @@ const data = {
     contactAffiliation: "Oulun yliopistollinen sairaala · Oulun yliopisto",
     footerGroup: "Oulun perioperatiivisen ja tehohoidon hemodynamiikan tutkimusryhmä",
     footerAffiliation: "Oulun yliopistollinen sairaala · Oulun yliopisto · Pohde",
-    lastUpdated: "Päivitetty: 24.11.2026"
+    lastUpdated: "Päivitetty: 1.12.2026"
   }
 };
 
+// Publication count follows the CV: 62 international + 3 Finnish peer-reviewed
+// articles, including Köykkä et al., J Ophthalmol, 29 November 2026.
+// OpenAlex works_count includes other publication types and is not used here.
 const stats = [
-  { value: "64", en: "Scientific publications", fi: "Tieteellistä julkaisua" },
+  { value: "65", key: "publications", en: "Peer-reviewed articles", fi: "Vertaisarvioitua artikkelia" },
   { value: "17", en: "Ongoing doctoral projects", fi: "Käynnissä olevaa väitöskirjahanketta" },
   { value: "4", en: "Completed doctoral supervisions", fi: "Valmistunutta väitöskirjaohjausta" },
-  { value: "14", en: "Scopus h-index", fi: "Scopus h-indeksi" }
+  { key: "hIndex", en: "OpenAlex h-index", fi: "OpenAlex h-indeksi" },
+  { key: "citations", en: "OpenAlex citations", fi: "OpenAlex-viittausta" }
 ];
+
+const OPENALEX_AUTHOR_ID = "https://openalex.org/A5001687626";
+const OPENALEX_ORCID = "https://orcid.org/0000-0001-5125-245X";
+const OPENALEX_URL = "https://api.openalex.org/authors/" + OPENALEX_ORCID +
+  "?select=id,orcid,cited_by_count,summary_stats";
+const OPENALEX_CACHE_KEY = "oulu-openalex-A5001687626-v1";
+const OPENALEX_CACHE_AGE = 24 * 60 * 60 * 1000;
+// Verified from the ORCID-matched OpenAlex author record, 1 December 2026.
+const OPENALEX_SNAPSHOT = Object.freeze({
+  authorId: OPENALEX_AUTHOR_ID,
+  hIndex: 17,
+  citations: 755,
+  checkedAt: "2026-12-01T06:54:56Z"
+});
+let openAlexMetrics = OPENALEX_SNAPSHOT;
+
+function validOpenAlexMetrics(value) {
+  return value && value.authorId === OPENALEX_AUTHOR_ID &&
+    Number.isSafeInteger(value.hIndex) && value.hIndex >= 0 &&
+    Number.isSafeInteger(value.citations) && value.citations >= value.hIndex &&
+    typeof value.checkedAt === "string" &&
+    Number.isFinite(Date.parse(value.checkedAt)) &&
+    Date.parse(value.checkedAt) <= Date.now() + 5 * 60 * 1000;
+}
+
+function readOpenAlexCache() {
+  try {
+    const cached = JSON.parse(localStorage.getItem(OPENALEX_CACHE_KEY));
+    return validOpenAlexMetrics(cached) &&
+      Date.parse(cached.checkedAt) >= Date.parse(OPENALEX_SNAPSHOT.checkedAt)
+      ? cached : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function refreshOpenAlexMetrics() {
+  const cached = readOpenAlexCache();
+  if (cached) {
+    openAlexMetrics = cached;
+    renderStats("piStats");
+    if (Date.now() - Date.parse(cached.checkedAt) < OPENALEX_CACHE_AGE) return;
+  }
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(OPENALEX_URL, {
+      signal: controller.signal,
+      credentials: "omit",
+      referrerPolicy: "no-referrer"
+    });
+    if (!response.ok) throw new Error("OpenAlex request failed");
+    const author = await response.json();
+    if (author.id !== OPENALEX_AUTHOR_ID || author.orcid !== OPENALEX_ORCID) {
+      throw new Error("OpenAlex author identity does not match");
+    }
+    const next = {
+      authorId: author.id,
+      hIndex: author.summary_stats?.h_index,
+      citations: author.cited_by_count,
+      checkedAt: new Date().toISOString()
+    };
+    if (!validOpenAlexMetrics(next)) throw new Error("Invalid OpenAlex metrics");
+    openAlexMetrics = next;
+    renderStats("piStats");
+    try {
+      localStorage.setItem(OPENALEX_CACHE_KEY, JSON.stringify(next));
+    } catch (_) {
+      // Metrics still work when browser storage is disabled or full.
+    }
+  } catch (_) {
+    // Keep the last verified values and their original check date on failure.
+  } finally {
+    clearTimeout(timeout);
+  }
+}
 
 const themes = [
   { icon: "🫀", title: "Hemodynamic monitoring", fiTitle: "Hemodynaaminen monitorointi", text: "Validation and clinical interpretation of pulmonary artery catheter data, transpulmonary thermodilution, pulse contour analysis, bioreactance, pulse-power analysis and non-invasive monitoring.", fiText: "Keuhkovaltimokatetriaineistojen, transpulmonaalisen termodiluution, pulssikontuurianalyysin, bioreaktanssin, pulse-power-analyysin ja noninvasiivisen monitoroinnin validointi ja kliininen tulkinta." },
@@ -512,7 +601,12 @@ const publications = [
   }
 ];
 
-let currentLang = localStorage.getItem("lang") || "en";
+let currentLang = "en";
+try {
+  if (localStorage.getItem("lang") === "fi") currentLang = "fi";
+} catch (_) {
+  // The page remains usable if browser storage is unavailable.
+}
 
 function textFor(item, field) {
   if (currentLang === "fi") {
@@ -526,11 +620,21 @@ function renderStats(targetId) {
   const target = document.getElementById(targetId);
   if (!target) return;
   target.innerHTML = stats.map((item) => `
-    <div class="stat">
-      <strong>${item.value}</strong>
+    <div class="stat${item.key === "publications" ? " stat-publications" : ""}">
+      <strong>${item.key === "hIndex" || item.key === "citations" ?
+        openAlexMetrics[item.key].toLocaleString(currentLang === "fi" ? "fi-FI" : "en-GB") : item.value}</strong>
       <span>${currentLang === "fi" ? item.fi : item.en}</span>
     </div>
   `).join("");
+  const checked = document.getElementById("openAlexChecked");
+  if (checked) {
+    const date = new Date(openAlexMetrics.checkedAt);
+    const formatted = new Intl.DateTimeFormat(currentLang === "fi" ? "fi-FI" : "en-GB", {
+      day: "numeric", month: currentLang === "fi" ? "numeric" : "long",
+      year: "numeric", timeZone: "Europe/Helsinki"
+    }).format(date);
+    checked.textContent = `${data[currentLang].metricsChecked} ${formatted}.`;
+  }
 }
 
 function renderCards(targetId, items, className) {
@@ -686,12 +790,13 @@ function setup() {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       currentLang = btn.dataset.lang;
-      localStorage.setItem("lang", currentLang);
+      try { localStorage.setItem("lang", currentLang); } catch (_) {}
       applyLanguage();
     });
   });
   setupMobileMenu();
   applyLanguage();
+  void refreshOpenAlexMetrics();
 }
 
 document.addEventListener("DOMContentLoaded", setup);
