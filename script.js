@@ -1,5 +1,16 @@
 const data = {
   en: {
+    navMethods: "Methods",
+    navPublications: "Publications",
+    partnersMore: "Consortium and OYS funding",
+    up: "Back to top",
+    skip: "Skip to content",
+    nav: "Main menu",
+    menu: "Menu",
+    noHits: "No ongoing projects match your search.",
+    filter: "Research theme",
+    lang: "Language",
+    title: "Oulu Hemodynamics Research Group",
     fundingTitle: "Research Council of Finland funding for hemodynamic research",
     fundingAim: "The Research Council of Finland has awarded funding to the Anesthesia Intelligence consortium, which aims to improve hemodynamic control and reduce postoperative complications through simulation intelligence.",
     fundingPartners: "The consortium brings together HUS Helsinki University Hospital, Aalto University and Oulu University Hospital (OYS). HUS is the coordinating institution, and the consortium is led by Adjunct Professor Erik Litonius. The Aalto University subproject is led by Professor Antti Oulasvirta, and the Oulu University Hospital subproject by Adjunct Professor Timo Kaakinen.",
@@ -10,12 +21,12 @@ const data = {
     hospital: "Oulu University Hospital",
     navResearch: "Research",
     navPrincipalInvestigator: "Principal investigator",
-    navMethods: "Research methods",
+
     navCollaboration: "Collaboration",
     navPeople: "People",
-    navPublications: "Selected publications",
+
     navContact: "Contact",
-    heroBadge: "Perioperative medicine · Intensive care · Monitoring",
+    heroBadge: "Anesthesiology and Intensive Care · Monitoring · Perioperative Medicine",
     heroTitle: "Oulu Perioperative and Critical Care Hemodynamics Research Group",
     heroText: "We study circulatory monitoring, oxygen delivery, dynamic hemodynamic variables and clinical outcomes in perioperative medicine, cardiac surgery, high-risk noncardiac surgery and critical care.",
     exploreResearch: "Explore research",
@@ -38,13 +49,13 @@ const data = {
     approachTitle: "From clinical monitoring signals to patient-relevant outcomes",
     approachText: "We combine pragmatic clinical datasets, prospective method-comparison studies and physiologic reasoning to evaluate how hemodynamic variables should be measured, interpreted and used in perioperative and critical care.",
     piDegree: "MD, PhD, Adjunct Professor of Anaesthesiology and Intensive Care",
-    piCardText: "Head of Anesthesia Services, Oulu University Hospital. Research group leader since 2017.",
+    piCardText: "Head of Anesthesia Services, Oulu University Hospital.",
     piText1: "The research group has been led by Dr Kaakinen since 2017. The central research focus is the clinical reliability and interpretation of hemodynamic monitoring methods and the association between circulatory variables and patient-centered outcomes.",
     publicationCountNote: "Publication count checked against the CV on 1 December 2026.",
     metricsSource: "H-index and citations:",
     metricsAutomatic: "Updated automatically.",
     metricsChecked: "Checked",
-    piText2: "Current research combines large retrospective clinical datasets, prospective method-comparison studies, high-risk perioperative cohorts and intensive care data from Oulu University Hospital.",
+    piText2: "Current research combines large retrospective clinical datasets, prospective method-comparison studies, high-risk perioperative cohorts and intensive care data from Oulu University Hospital. The group also studies how artificial intelligence can support hemodynamic monitoring and management during anaesthesia.",
     methodsEyebrow: "Research methods",
     methodsTitle: "How we evaluate monitoring data",
     methodsArticleEyebrow: "Read about our methods",
@@ -52,7 +63,7 @@ const data = {
     methodsArticleText: "A practical introduction to accuracy, precision, Bland–Altman analysis and the assessment of changes in hemodynamic measurements.",
     methodsArticleEnglish: "English translation · PDF",
     methodsArticleFinnish: "Finnish original · PDF",
-    methodsArticleSource: "Original publication at Finnanest ↗",
+    methodsArticleSource: "Original publication at Finnanest",
     methodsText: "Our monitoring studies combine reference-method comparisons, agreement analysis, trending assessment and clinically anchored outcome modelling. The emphasis is on whether a signal is accurate, trackable and interpretable enough to support clinical judgement.",
     portfolioEyebrow: "Research portfolio",
     portfolioTitle: "Core study lines",
@@ -88,25 +99,36 @@ const data = {
     contactAffiliation: "Oulu University Hospital · University of Oulu",
     footerGroup: "Oulu Perioperative and Critical Care Hemodynamics Research Group",
     footerAffiliation: "Oulu University Hospital · University of Oulu · Pohde",
-    lastUpdated: "Last updated: 1 December 2026"
+    lastUpdated: "Last updated: 11 December 2026"
   },
   fi: {
+    navMethods: "Menetelmät",
+    navPublications: "Julkaisut",
+    partnersMore: "Konsortio ja OYS:n rahoitus",
+    up: "Sivun alkuun",
+    skip: "Siirry sisältöön",
+    nav: "Päävalikko",
+    menu: "Valikko",
+    noHits: "Haulla ei löytynyt käynnissä olevia hankkeita.",
+    filter: "Tutkimusteema",
+    lang: "Kieli",
+    title: "Oulu Hemodynamics -tutkimusryhmä",
     fundingTitle: "Suomen Akatemialta rahoitus anestesiologiseen tekoäly­tutkimukseen",
     fundingAim: "Suomen Akatemia on myöntänyt rahoituksen Anesthesia Intelligence -konsortiolle, jonka tavoitteena on parantaa verenkierron hallintaa ja vähentää leikkauksen jälkeisiä komplikaatioita simulaatioälyn avulla.",
     fundingPartners: "Konsortion osapuolet ovat HUS, Aalto-yliopisto ja Oulun yliopistollinen sairaala (OYS). Vetovastuu on HUSilla, ja konsortiota johtaa dosentti Erik Litonius. Aalto-yliopiston osahanketta johtaa professori Antti Oulasvirta ja OYS:n osahanketta dosentti Timo Kaakinen.",
     fundingBudget: "OYS:n osahankkeen kokonaisrahoitus vuosille 2027–2030 on 795 130 euroa, josta Suomen Akatemian myöntämä rahoitus on 556 592 euroa ja OYS:n omarahoitusosuus 238 538 euroa.",
     fundingGrant: "Suomen Akatemian päätösnumero 380281.",
     consortiumFundingLink: "Rahoitus 2027–2030",
-    shortName: "Oulun kliinisen hemodynamiikan tutkimusryhmä",
+    shortName: "Oulu Hemodynamics -tutkimusryhmä",
     hospital: "Oulun yliopistollinen sairaala",
     navResearch: "Tutkimus",
     navPrincipalInvestigator: "Vastuullinen tutkija",
-    navMethods: "Tutkimusmenetelmät",
+
     navCollaboration: "Yhteistyö",
     navPeople: "Tutkijat",
-    navPublications: "Valitut julkaisut",
+
     navContact: "Yhteys",
-    heroBadge: "Perioperatiivinen lääketiede · Tehohoito · Monitorointi",
+    heroBadge: "Anestesiologia ja tehohoito · Monitorointi · Perioperatiivinen lääketiede",
     heroTitle: "Oulun perioperatiivisen lääketieteen ja tehohoidon hemodynamiikan tutkimusryhmä",
     heroText: "Tutkimme verenkierron monitorointia, hapenkuljetusta, dynaamisia hemodynaamisia muuttujia ja kliinisiä hoitotuloksia perioperatiivisessa lääketieteessä, sydänkirurgiassa, suuren riskin muussa kirurgiassa ja tehohoidossa.",
     exploreResearch: "Tutustu tutkimukseen",
@@ -129,13 +151,13 @@ const data = {
     approachTitle: "Kliinisistä monitorointisignaaleista potilaalle merkityksellisiin lopputuloksiin",
     approachText: "Yhdistämme kliinisiä aineistoja, prospektiivisia menetelmävertailuja ja fysiologista päättelyä arvioidaksemme, miten hemodynaamisia muuttujia kannattaa mitata, tulkita ja hyödyntää perioperatiivisessa hoidossa ja tehohoidossa.",
     piDegree: "LT, anestesiologian ja tehohoidon dosentti",
-    piCardText: "Osastonylilääkäri, Oulun yliopistollinen sairaala. Tutkimusryhmän vastuullinen tutkija vuodesta 2017.",
+    piCardText: "Osastonylilääkäri, Oulun yliopistollinen sairaala.",
     piText1: "Timo Kaakinen on toiminut tutkimusryhmän vastuullisena tutkijana vuodesta 2017. Keskeinen tutkimuksen painopiste on hemodynaamisten monitorointimenetelmien kliininen luotettavuus ja tulkinta sekä verenkiertomuuttujien yhteys potilaalle merkityksellisiin hoitotuloksiin.",
     publicationCountNote: "Julkaisumäärä tarkistettu CV:stä 1.12.2026.",
     metricsSource: "H-indeksi ja viittaukset:",
     metricsAutomatic: "Päivittyy automaattisesti.",
     metricsChecked: "Tarkistettu",
-    piText2: "Nykyinen tutkimus yhdistää suuria retrospektiivisiä kliinisiä aineistoja, prospektiivisia menetelmävertailuja, suuren riskin perioperatiivisia kohortteja ja OYS:n tehohoitoaineistoja.",
+    piText2: "Nykyinen tutkimus yhdistää suuria retrospektiivisiä kliinisiä aineistoja, prospektiivisia menetelmävertailuja, suuren riskin perioperatiivisia kohortteja ja OYS:n tehohoitoaineistoja. Ryhmä tutkii myös, miten tekoäly voi tukea verenkierron seurantaa ja hoitoa anestesian aikana.",
     methodsEyebrow: "Tutkimusmenetelmät",
     methodsTitle: "Miten arvioimme monitorointitietoa",
     methodsArticleEyebrow: "Tutustu menetelmiimme",
@@ -143,7 +165,7 @@ const data = {
     methodsArticleText: "Käytännönläheinen katsaus mittausten tarkkuuteen ja toistettavuuteen, Bland–Altman-analyysiin sekä hemodynaamisten muutosten arviointiin.",
     methodsArticleEnglish: "Englanninkielinen käännös · PDF",
     methodsArticleFinnish: "Suomenkielinen alkuperäinen · PDF",
-    methodsArticleSource: "Alkuperäinen julkaisu Finnanestissa ↗",
+    methodsArticleSource: "Alkuperäinen julkaisu Finnanestissa",
     methodsText: "Monitorointitutkimuksissamme yhdistyvät referenssimenetelmiin perustuvat vertailut, yhtäpitävyyden arviointi, trendiseurannan analyysi ja kliinisesti ankkuroitu lopputulosmallinnus. Painopiste on siinä, onko mittaussignaali riittävän tarkka, seurattava ja tulkittava tukemaan kliinistä päätöksentekoa.",
     portfolioEyebrow: "Tutkimuskokonaisuus",
     portfolioTitle: "Keskeiset tutkimuslinjat",
@@ -179,7 +201,7 @@ const data = {
     contactAffiliation: "Oulun yliopistollinen sairaala · Oulun yliopisto",
     footerGroup: "Oulun perioperatiivisen ja tehohoidon hemodynamiikan tutkimusryhmä",
     footerAffiliation: "Oulun yliopistollinen sairaala · Oulun yliopisto · Pohde",
-    lastUpdated: "Päivitetty: 1.12.2026"
+    lastUpdated: "Päivitetty: 11.12.2026"
   }
 };
 
@@ -642,10 +664,10 @@ function renderCards(targetId, items, className) {
   if (!target) return;
   target.innerHTML = items.map((item) => `
     <article class="${className}">
-      ${item.icon ? `<div class="theme-icon">${item.icon}</div>` : ""}
+
       <h3>${textFor(item, "title")}</h3>
       <p>${textFor(item, "text")}</p>
-      ${item.link ? `<a class="research-collaboration-link" href="${item.link}" target="_blank" rel="noopener">${textFor(item, "linkText")} ↗</a>` : ""}
+      ${item.link ? `<a class="research-collaboration-link" href="${item.link}" target="_blank" rel="noopener">${textFor(item, "linkText")}</a>` : ""}
     </article>
   `).join("");
 }
@@ -695,7 +717,7 @@ function renderCompleted() {
       <h3>${item.name}</h3>
       <p>${textFor(item, "title")}</p>
       <div class="supervisor">${textFor(item, "supervisor")}</div>
-      ${item.link ? `<a class="thesis-link" href="${item.link}" target="_blank" rel="noopener">${textFor(item, "linkText")} ↗</a>` : ""}
+      ${item.link ? `<a class="thesis-link" href="${item.link}" target="_blank" rel="noopener">${textFor(item, "linkText")}</a>` : ""}
     </article>
   `).join("");
 }
@@ -708,7 +730,7 @@ function renderPublications() {
       <div class="publication-number">${index + 1}</div>
       <div>
         <p>${item.text}</p>
-        <a href="${item.link}" target="_blank" rel="noopener">Open access ↗</a>
+        <a href="${item.link}" target="_blank" rel="noopener">Open access</a>
       </div>
     </article>
   `).join("");
@@ -732,6 +754,7 @@ function setupFilters() {
       return (!q || text.includes(q)) && (!theme || item.theme === theme);
     });
     renderProjects(filtered);
+    document.getElementById("noResults").hidden = Boolean(filtered.length);
   };
   search.oninput = filter;
   select.onchange = filter;
@@ -741,6 +764,10 @@ function setupFilters() {
 function applyLanguage() {
   const dict = data[currentLang];
   document.documentElement.lang = currentLang;
+  document.title = dict.title;
+  for (const [s,key] of [["#mainNav","nav"],[".menu-toggle","menu"],[".language-switcher","lang"],["#themeFilter","filter"],["#projectSearch","searchPlaceholder"]]) {
+    document.querySelector(s).setAttribute("aria-label",dict[key]);
+  }
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (dict[key]) el.textContent = dict[key];
@@ -751,7 +778,31 @@ function applyLanguage() {
   });
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === currentLang);
+    btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
   });
+  if(currentLang === "fi"){
+    const title = document.getElementById("lead");
+    const splitAt = dict.shortName.lastIndexOf(" ");
+    const lastWord = document.createElement("span");
+    lastWord.textContent = dict.shortName.slice(splitAt + 1);
+    title.replaceChildren(dict.shortName.slice(0, splitAt + 1), lastWord);
+  }
+  const intro = document.querySelector(".intro");
+  const topics = dict.heroBadge.split(" · ");
+  intro.replaceChildren();
+  topics.forEach((topic, i) => {
+    if(i){
+      const dot = document.createElement("span");
+      dot.className = "topic-dot dot-" + i;
+      dot.textContent = " · ";
+      intro.append(dot);
+    }
+    const label = document.createElement("span");
+    label.className = "topic";
+    label.textContent = topic;
+    intro.append(label);
+  });
+  if(matchMedia("(max-width:700px)").matches) document.querySelector("#projectSearch").placeholder=currentLang==="fi"?"Hae tutkijaa tai hanketta":"Search researchers or projects";
   renderAll();
 }
 
@@ -773,9 +824,19 @@ function setupMobileMenu() {
   const mainNav = document.getElementById("mainNav");
   if (!menuToggle || !mainNav) return;
 
+  function closeMenu() {
+    mainNav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded","false");
+  }
+  document.addEventListener("keydown",e=>{
+    if (e.key === "Escape" && mainNav.classList.contains("open")) {closeMenu();menuToggle.focus();}
+  });
+  document.addEventListener("click",e=>{if(!mainNav.contains(e.target)&&!menuToggle.contains(e.target)) closeMenu()});
+  mainNav.addEventListener("focusout",e=>{if(e.relatedTarget&&!mainNav.contains(e.relatedTarget)&&e.relatedTarget!==menuToggle) closeMenu()});
   menuToggle.addEventListener("click", () => {
     const isOpen = mainNav.classList.toggle("open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
+    if(isOpen) mainNav.querySelector("a").focus({preventScroll:true});
   });
 
   mainNav.querySelectorAll("a").forEach((link) => {
@@ -795,6 +856,18 @@ function setup() {
     });
   });
   setupMobileMenu();
+  const links=[...document.querySelectorAll("#mainNav a")];
+  const sections=links.map(a=>document.querySelector(a.hash));
+  let request;
+  function mark(){
+    request=null;
+    let current=-1;
+    sections.forEach((section,i)=>{if (section.getBoundingClientRect().top <= 155) current=i});
+    if(window.scrollY+innerHeight>=document.documentElement.scrollHeight-4) current=sections.length-1;
+    links.forEach((a,i)=>i===current?a.setAttribute("aria-current","location"):a.removeAttribute("aria-current"));
+  }
+  window.addEventListener("scroll",()=>{if(!request)request=requestAnimationFrame(mark)},{passive:true});
+  mark();
   applyLanguage();
   void refreshOpenAlexMetrics();
 }
